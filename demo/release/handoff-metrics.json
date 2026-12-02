@@ -1,0 +1,1558 @@
+[
+  {
+    "baseline_runs": {
+      "checkout-route-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "routing.yaml",
+        "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      },
+      "pricing-tier-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "catalog.json",
+        "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      },
+      "webhook-route-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "routing.yaml",
+        "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      }
+    },
+    "case": "direct",
+    "changed_paths": {
+      "catalog.json": {
+        "source_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+        "target_sha256": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e"
+      }
+    },
+    "expected": {
+      "proofrelay_target_checks": [
+        "pricing-tier-test"
+      ],
+      "proofrelay_unresolved": [],
+      "target_failures": [
+        "pricing-tier-test"
+      ],
+      "transitive_target_checks": [
+        "pricing-tier-test"
+      ]
+    },
+    "policies": {
+      "full_suite": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "fail",
+          "webhook-route-test": "pass"
+        },
+        "false_greens": [],
+        "target_checks": 3,
+        "target_runs": {
+          "checkout-route-test": {
+            "commit_sha": "9990e8c44d1e57de8f758cfe4e251ca0c0940f2f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "pricing-tier-test": {
+            "commit_sha": "9990e8c44d1e57de8f758cfe4e251ca0c0940f2f",
+            "input_artifact": "catalog.json",
+            "input_sha256": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "webhook-route-test": {
+            "commit_sha": "9990e8c44d1e57de8f758cfe4e251ca0c0940f2f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          }
+        },
+        "unresolved": []
+      },
+      "proofrelay": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "fail",
+          "webhook-route-test": "pass"
+        },
+        "false_greens": [],
+        "target_checks": 1,
+        "target_runs": {
+          "pricing-tier-test": {
+            "commit_sha": "9990e8c44d1e57de8f758cfe4e251ca0c0940f2f",
+            "input_artifact": "catalog.json",
+            "input_sha256": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          }
+        },
+        "unresolved": []
+      },
+      "transitive": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "fail",
+          "webhook-route-test": "pass"
+        },
+        "false_greens": [],
+        "target_checks": 1,
+        "target_runs": {
+          "pricing-tier-test": {
+            "commit_sha": "9990e8c44d1e57de8f758cfe4e251ca0c0940f2f",
+            "input_artifact": "catalog.json",
+            "input_sha256": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          }
+        },
+        "unresolved": []
+      }
+    },
+    "proofrelay_after": {
+      "checks_to_rerun": [],
+      "claims": [
+        {
+          "check": "checkout-route-test",
+          "claim": "checkout-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "checkout",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/checkout-route-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "pricing-tier-test",
+          "claim": "pricing-keeps-tiers",
+          "execution": {
+            "commit_sha": "9990e8c44d1e57de8f758cfe4e251ca0c0940f2f",
+            "input_artifact": "catalog.json",
+            "input_sha256": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "catalog.json",
+              "path": [
+                "pricing",
+                "catalog.json"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON"
+              ],
+              "target_digest": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e",
+              "verified_digest": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e"
+            }
+          ],
+          "run": "target/pricing-tier-test",
+          "status": "failed_on_target",
+          "verified_snapshot": "target"
+        },
+        {
+          "check": "webhook-route-test",
+          "claim": "webhook-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "webhook",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/webhook-route-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        }
+      ],
+      "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+      "target": "target",
+      "target_commit": "9990e8c44d1e57de8f758cfe4e251ca0c0940f2f"
+    },
+    "proofrelay_before": {
+      "checks_to_rerun": [
+        "pricing-tier-test"
+      ],
+      "claims": [
+        {
+          "check": "checkout-route-test",
+          "claim": "checkout-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "checkout",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/checkout-route-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "pricing-tier-test",
+          "claim": "pricing-keeps-tiers",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "catalog.json",
+            "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "catalog.json",
+              "path": [
+                "pricing",
+                "catalog.json"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON"
+              ],
+              "target_digest": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e",
+              "verified_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec"
+            }
+          ],
+          "run": "baseline/pricing-tier-test",
+          "status": "stale",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "webhook-route-test",
+          "claim": "webhook-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "webhook",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/webhook-route-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        }
+      ],
+      "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+      "target": "target",
+      "target_commit": "9990e8c44d1e57de8f758cfe4e251ca0c0940f2f"
+    },
+    "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+    "target_commit": "9990e8c44d1e57de8f758cfe4e251ca0c0940f2f",
+    "transitive_explanation": {
+      "checkout-route-test": {
+        "affected_paths": [],
+        "claim": "checkout-routes",
+        "reason": "no changed dependency",
+        "selected": false,
+        "source_paths": [
+          [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "target_paths": [
+          [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ]
+        ]
+      },
+      "pricing-tier-test": {
+        "affected_paths": [
+          [
+            "pricing",
+            "catalog.json"
+          ]
+        ],
+        "claim": "pricing-keeps-tiers",
+        "reason": "changed dependency",
+        "selected": true,
+        "source_paths": [
+          [
+            "pricing",
+            "catalog.json"
+          ]
+        ],
+        "target_paths": [
+          [
+            "pricing",
+            "catalog.json"
+          ]
+        ]
+      },
+      "webhook-route-test": {
+        "affected_paths": [],
+        "claim": "webhook-routes",
+        "reason": "no changed dependency",
+        "selected": false,
+        "source_paths": [
+          [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "target_paths": [
+          [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "baseline_runs": {
+      "checkout-route-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "routing.yaml",
+        "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      },
+      "pricing-tier-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "catalog.json",
+        "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      },
+      "webhook-route-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "routing.yaml",
+        "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      }
+    },
+    "case": "transitive",
+    "changed_paths": {
+      "routing.yaml": {
+        "source_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+        "target_sha256": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328"
+      }
+    },
+    "expected": {
+      "proofrelay_target_checks": [
+        "checkout-route-test",
+        "webhook-route-test"
+      ],
+      "proofrelay_unresolved": [],
+      "target_failures": [
+        "webhook-route-test"
+      ],
+      "transitive_target_checks": [
+        "checkout-route-test",
+        "webhook-route-test"
+      ]
+    },
+    "policies": {
+      "full_suite": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "pass",
+          "webhook-route-test": "fail"
+        },
+        "false_greens": [],
+        "target_checks": 3,
+        "target_runs": {
+          "checkout-route-test": {
+            "commit_sha": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "pricing-tier-test": {
+            "commit_sha": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+            "input_artifact": "catalog.json",
+            "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "webhook-route-test": {
+            "commit_sha": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          }
+        },
+        "unresolved": []
+      },
+      "proofrelay": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "pass",
+          "webhook-route-test": "fail"
+        },
+        "false_greens": [],
+        "target_checks": 2,
+        "target_runs": {
+          "checkout-route-test": {
+            "commit_sha": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "webhook-route-test": {
+            "commit_sha": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          }
+        },
+        "unresolved": []
+      },
+      "transitive": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "pass",
+          "webhook-route-test": "fail"
+        },
+        "false_greens": [],
+        "target_checks": 2,
+        "target_runs": {
+          "checkout-route-test": {
+            "commit_sha": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "webhook-route-test": {
+            "commit_sha": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          }
+        },
+        "unresolved": []
+      }
+    },
+    "proofrelay_after": {
+      "checks_to_rerun": [],
+      "claims": [
+        {
+          "check": "checkout-route-test",
+          "claim": "checkout-routes",
+          "execution": {
+            "commit_sha": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "checkout",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+              "verified_digest": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328"
+            }
+          ],
+          "run": "target/checkout-route-test",
+          "status": "passed_on_target",
+          "verified_snapshot": "target"
+        },
+        {
+          "check": "pricing-tier-test",
+          "claim": "pricing-keeps-tiers",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "catalog.json",
+            "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "catalog.json",
+              "path": [
+                "pricing",
+                "catalog.json"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON"
+              ],
+              "target_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+              "verified_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec"
+            }
+          ],
+          "run": "baseline/pricing-tier-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "webhook-route-test",
+          "claim": "webhook-routes",
+          "execution": {
+            "commit_sha": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "webhook",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+              "verified_digest": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328"
+            }
+          ],
+          "run": "target/webhook-route-test",
+          "status": "failed_on_target",
+          "verified_snapshot": "target"
+        }
+      ],
+      "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+      "target": "target",
+      "target_commit": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f"
+    },
+    "proofrelay_before": {
+      "checks_to_rerun": [
+        "checkout-route-test",
+        "webhook-route-test"
+      ],
+      "claims": [
+        {
+          "check": "checkout-route-test",
+          "claim": "checkout-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "checkout",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/checkout-route-test",
+          "status": "stale",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "pricing-tier-test",
+          "claim": "pricing-keeps-tiers",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "catalog.json",
+            "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "catalog.json",
+              "path": [
+                "pricing",
+                "catalog.json"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON"
+              ],
+              "target_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+              "verified_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec"
+            }
+          ],
+          "run": "baseline/pricing-tier-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "webhook-route-test",
+          "claim": "webhook-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "webhook",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/webhook-route-test",
+          "status": "stale",
+          "verified_snapshot": "baseline"
+        }
+      ],
+      "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+      "target": "target",
+      "target_commit": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f"
+    },
+    "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+    "target_commit": "6ad50cb5f99a4e8dfdbab613e4d9d5a2036d7b5f",
+    "transitive_explanation": {
+      "checkout-route-test": {
+        "affected_paths": [
+          [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "claim": "checkout-routes",
+        "reason": "changed dependency",
+        "selected": true,
+        "source_paths": [
+          [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "target_paths": [
+          [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ]
+        ]
+      },
+      "pricing-tier-test": {
+        "affected_paths": [],
+        "claim": "pricing-keeps-tiers",
+        "reason": "no changed dependency",
+        "selected": false,
+        "source_paths": [
+          [
+            "pricing",
+            "catalog.json"
+          ]
+        ],
+        "target_paths": [
+          [
+            "pricing",
+            "catalog.json"
+          ]
+        ]
+      },
+      "webhook-route-test": {
+        "affected_paths": [
+          [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "claim": "webhook-routes",
+        "reason": "changed dependency",
+        "selected": true,
+        "source_paths": [
+          [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "target_paths": [
+          [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "baseline_runs": {
+      "checkout-route-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "routing.yaml",
+        "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      },
+      "pricing-tier-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "catalog.json",
+        "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      },
+      "webhook-route-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "routing.yaml",
+        "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      }
+    },
+    "case": "independent",
+    "changed_paths": {
+      "notes.txt": {
+        "source_sha256": null,
+        "target_sha256": "2bbb68049f6cca3e92c9c6992123467a0d94c883f0422f32223efe6a87449497"
+      }
+    },
+    "expected": {
+      "proofrelay_target_checks": [],
+      "proofrelay_unresolved": [],
+      "target_failures": [],
+      "transitive_target_checks": []
+    },
+    "policies": {
+      "full_suite": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "pass",
+          "webhook-route-test": "pass"
+        },
+        "false_greens": [],
+        "target_checks": 3,
+        "target_runs": {
+          "checkout-route-test": {
+            "commit_sha": "2fe599459f6d92817740cd7f97844d85ab476614",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "pricing-tier-test": {
+            "commit_sha": "2fe599459f6d92817740cd7f97844d85ab476614",
+            "input_artifact": "catalog.json",
+            "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "webhook-route-test": {
+            "commit_sha": "2fe599459f6d92817740cd7f97844d85ab476614",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          }
+        },
+        "unresolved": []
+      },
+      "proofrelay": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "pass",
+          "webhook-route-test": "pass"
+        },
+        "false_greens": [],
+        "target_checks": 0,
+        "target_runs": {},
+        "unresolved": []
+      },
+      "transitive": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "pass",
+          "webhook-route-test": "pass"
+        },
+        "false_greens": [],
+        "target_checks": 0,
+        "target_runs": {},
+        "unresolved": []
+      }
+    },
+    "proofrelay_after": {
+      "checks_to_rerun": [],
+      "claims": [
+        {
+          "check": "checkout-route-test",
+          "claim": "checkout-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "checkout",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/checkout-route-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "pricing-tier-test",
+          "claim": "pricing-keeps-tiers",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "catalog.json",
+            "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "catalog.json",
+              "path": [
+                "pricing",
+                "catalog.json"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON"
+              ],
+              "target_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+              "verified_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec"
+            }
+          ],
+          "run": "baseline/pricing-tier-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "webhook-route-test",
+          "claim": "webhook-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "webhook",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/webhook-route-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        }
+      ],
+      "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+      "target": "target",
+      "target_commit": "2fe599459f6d92817740cd7f97844d85ab476614"
+    },
+    "proofrelay_before": {
+      "checks_to_rerun": [],
+      "claims": [
+        {
+          "check": "checkout-route-test",
+          "claim": "checkout-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "checkout",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/checkout-route-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "pricing-tier-test",
+          "claim": "pricing-keeps-tiers",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "catalog.json",
+            "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "catalog.json",
+              "path": [
+                "pricing",
+                "catalog.json"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON"
+              ],
+              "target_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+              "verified_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec"
+            }
+          ],
+          "run": "baseline/pricing-tier-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        },
+        {
+          "check": "webhook-route-test",
+          "claim": "webhook-routes",
+          "execution": {
+            "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "webhook",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": "baseline/webhook-route-test",
+          "status": "reusable",
+          "verified_snapshot": "baseline"
+        }
+      ],
+      "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+      "target": "target",
+      "target_commit": "2fe599459f6d92817740cd7f97844d85ab476614"
+    },
+    "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+    "target_commit": "2fe599459f6d92817740cd7f97844d85ab476614",
+    "transitive_explanation": {
+      "checkout-route-test": {
+        "affected_paths": [],
+        "claim": "checkout-routes",
+        "reason": "no changed dependency",
+        "selected": false,
+        "source_paths": [
+          [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "target_paths": [
+          [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ]
+        ]
+      },
+      "pricing-tier-test": {
+        "affected_paths": [],
+        "claim": "pricing-keeps-tiers",
+        "reason": "no changed dependency",
+        "selected": false,
+        "source_paths": [
+          [
+            "pricing",
+            "catalog.json"
+          ]
+        ],
+        "target_paths": [
+          [
+            "pricing",
+            "catalog.json"
+          ]
+        ]
+      },
+      "webhook-route-test": {
+        "affected_paths": [],
+        "claim": "webhook-routes",
+        "reason": "no changed dependency",
+        "selected": false,
+        "source_paths": [
+          [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "target_paths": [
+          [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "baseline_runs": {
+      "checkout-route-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "routing.yaml",
+        "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      },
+      "pricing-tier-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "catalog.json",
+        "input_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      },
+      "webhook-route-test": {
+        "commit_sha": "27904497ebeb97df633859334cbe29cbcc11da3c",
+        "input_artifact": "routing.yaml",
+        "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+        "manifest_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "result": "pass",
+        "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+        "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+      }
+    },
+    "case": "incomplete",
+    "changed_paths": {
+      "catalog.json": {
+        "source_sha256": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+        "target_sha256": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e"
+      },
+      "manifest.json": {
+        "source_sha256": "5282c984155b2fa13c16e69156e2306b68f31f8e12ba75bf76737b92971b77f7",
+        "target_sha256": "e2a2192e9778e4a9979d4eeb19e14639c9f844c2dca2ec9b13258290061e5ebe"
+      }
+    },
+    "expected": {
+      "proofrelay_target_checks": [],
+      "proofrelay_unresolved": [
+        "checkout-route-test",
+        "pricing-tier-test",
+        "webhook-route-test"
+      ],
+      "target_failures": [
+        "pricing-tier-test"
+      ],
+      "transitive_target_checks": [
+        "pricing-tier-test"
+      ]
+    },
+    "policies": {
+      "full_suite": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "fail",
+          "webhook-route-test": "pass"
+        },
+        "false_greens": [],
+        "target_checks": 3,
+        "target_runs": {
+          "checkout-route-test": {
+            "commit_sha": "09d011576b25998dbb9fcf2ae57764fc9587efc9",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "e2a2192e9778e4a9979d4eeb19e14639c9f844c2dca2ec9b13258290061e5ebe",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "pricing-tier-test": {
+            "commit_sha": "09d011576b25998dbb9fcf2ae57764fc9587efc9",
+            "input_artifact": "catalog.json",
+            "input_sha256": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e",
+            "manifest_sha256": "e2a2192e9778e4a9979d4eeb19e14639c9f844c2dca2ec9b13258290061e5ebe",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          },
+          "webhook-route-test": {
+            "commit_sha": "09d011576b25998dbb9fcf2ae57764fc9587efc9",
+            "input_artifact": "routing.yaml",
+            "input_sha256": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+            "manifest_sha256": "e2a2192e9778e4a9979d4eeb19e14639c9f844c2dca2ec9b13258290061e5ebe",
+            "result": "pass",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          }
+        },
+        "unresolved": []
+      },
+      "proofrelay": {
+        "decisions": {},
+        "false_greens": [],
+        "target_checks": 0,
+        "target_runs": {},
+        "unresolved": [
+          "checkout-route-test",
+          "pricing-tier-test",
+          "webhook-route-test"
+        ]
+      },
+      "transitive": {
+        "decisions": {
+          "checkout-route-test": "pass",
+          "pricing-tier-test": "fail",
+          "webhook-route-test": "pass"
+        },
+        "false_greens": [],
+        "target_checks": 1,
+        "target_runs": {
+          "pricing-tier-test": {
+            "commit_sha": "09d011576b25998dbb9fcf2ae57764fc9587efc9",
+            "input_artifact": "catalog.json",
+            "input_sha256": "158e454c27e60a7d6118bb99bbe528424dc71cce597100bbc60701ba482f117e",
+            "manifest_sha256": "e2a2192e9778e4a9979d4eeb19e14639c9f844c2dca2ec9b13258290061e5ebe",
+            "result": "fail",
+            "service_sha256": "6f1eb67dd0814d7939f37ade6efb3a91c7606299b8f5d4fcb705c69bba3eab5d",
+            "test_sha256": "04daffe036e3691f9352114c6f028202f9f3d7082544a3ddc53540c206f7f1fe"
+          }
+        },
+        "unresolved": []
+      }
+    },
+    "proofrelay_after": {
+      "checks_to_rerun": [],
+      "claims": [
+        {
+          "check": "checkout-route-test",
+          "claim": "checkout-routes",
+          "diagnostics": [
+            "The Git manifest is outside the reviewed synthetic fixture.",
+            "The commits declare different manifests. Baseline coverage cannot be verified."
+          ],
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "checkout",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": null,
+          "status": "unknown",
+          "verified_snapshot": null
+        },
+        {
+          "check": "pricing-tier-test",
+          "claim": "pricing-keeps-tiers",
+          "diagnostics": [
+            "Component 'pricing' declares no dependencies.",
+            "The Git manifest is outside the reviewed synthetic fixture.",
+            "The check input 'catalog.json' is not reachable.",
+            "The commits declare different manifests. Baseline coverage cannot be verified."
+          ],
+          "paths": [],
+          "run": null,
+          "status": "unknown",
+          "verified_snapshot": null
+        },
+        {
+          "check": "webhook-route-test",
+          "claim": "webhook-routes",
+          "diagnostics": [
+            "The Git manifest is outside the reviewed synthetic fixture.",
+            "The commits declare different manifests. Baseline coverage cannot be verified."
+          ],
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "webhook",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": null,
+          "status": "unknown",
+          "verified_snapshot": null
+        }
+      ],
+      "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+      "target": "target",
+      "target_commit": "09d011576b25998dbb9fcf2ae57764fc9587efc9"
+    },
+    "proofrelay_before": {
+      "checks_to_rerun": [],
+      "claims": [
+        {
+          "check": "checkout-route-test",
+          "claim": "checkout-routes",
+          "diagnostics": [
+            "The Git manifest is outside the reviewed synthetic fixture.",
+            "The commits declare different manifests. Baseline coverage cannot be verified."
+          ],
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "checkout",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": null,
+          "status": "unknown",
+          "verified_snapshot": null
+        },
+        {
+          "check": "pricing-tier-test",
+          "claim": "pricing-keeps-tiers",
+          "diagnostics": [
+            "Component 'pricing' declares no dependencies.",
+            "The Git manifest is outside the reviewed synthetic fixture.",
+            "The check input 'catalog.json' is not reachable.",
+            "The commits declare different manifests. Baseline coverage cannot be verified."
+          ],
+          "paths": [],
+          "run": null,
+          "status": "unknown",
+          "verified_snapshot": null
+        },
+        {
+          "check": "webhook-route-test",
+          "claim": "webhook-routes",
+          "diagnostics": [
+            "The Git manifest is outside the reviewed synthetic fixture.",
+            "The commits declare different manifests. Baseline coverage cannot be verified."
+          ],
+          "paths": [
+            {
+              "artifact": "routing.yaml",
+              "path": [
+                "webhook",
+                "router",
+                "routing.yaml"
+              ],
+              "relationship_types": [
+                "DEPENDS_ON",
+                "DEPENDS_ON"
+              ],
+              "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+              "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+            }
+          ],
+          "run": null,
+          "status": "unknown",
+          "verified_snapshot": null
+        }
+      ],
+      "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+      "target": "target",
+      "target_commit": "09d011576b25998dbb9fcf2ae57764fc9587efc9"
+    },
+    "source_commit": "27904497ebeb97df633859334cbe29cbcc11da3c",
+    "target_commit": "09d011576b25998dbb9fcf2ae57764fc9587efc9",
+    "transitive_explanation": {
+      "checkout-route-test": {
+        "affected_paths": [],
+        "claim": "checkout-routes",
+        "reason": "no changed dependency",
+        "selected": false,
+        "source_paths": [
+          [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "target_paths": [
+          [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ]
+        ]
+      },
+      "pricing-tier-test": {
+        "affected_paths": [
+          [
+            "pricing",
+            "catalog.json"
+          ]
+        ],
+        "claim": "pricing-keeps-tiers",
+        "reason": "incomplete dependencies",
+        "selected": true,
+        "source_paths": [
+          [
+            "pricing",
+            "catalog.json"
+          ]
+        ],
+        "target_paths": []
+      },
+      "webhook-route-test": {
+        "affected_paths": [],
+        "claim": "webhook-routes",
+        "reason": "no changed dependency",
+        "selected": false,
+        "source_paths": [
+          [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ]
+        ],
+        "target_paths": [
+          [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ]
+        ]
+      }
+    }
+  }
+]

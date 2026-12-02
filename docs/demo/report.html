@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProofRelay · Release evidence</title>
+<style>
+:root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; background: #f3f1eb; color: #1d2925; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #182e26; color: #fbfaf4; }
+.frame { width: min(100% - 2.5rem, 69rem); margin-inline: auto; }
+.hero { padding-block: 2.4rem 2.7rem; }
+.wordmark { margin: 0 0 2.6rem; color: #cce3a4; font-size: 1.05rem; font-weight: 800; }
+h1, h2, h3, p { margin-block: 0; }
+h1 { max-width: 18ch; font-size: clamp(2.4rem, 7vw, 4.6rem); line-height: 1.02; letter-spacing: -.065em; }
+.hero p:last-child { margin-top: 1.3rem; max-width: 48ch; color: #d1ded1; }
+main { padding-block: 1.5rem 4rem; }
+nav { display: flex; flex-wrap: wrap; gap: .65rem; margin-block: 1rem 3rem; }
+nav a { border: 1px solid #9ba69c; border-radius: .35rem; color: #243e34; padding: .45rem .65rem; }
+nav a:hover, nav a:focus-visible { border-color: #163e30; background: #ddecce; }
+.preview { background: #fff1cd; padding: .7rem 1rem; border-left: 3px solid #866016; }
+section { margin-block: 2.6rem; }
+.stage-heading { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.35rem); line-height: 1.12; letter-spacing: -.04em; }
+.stage-heading p { margin-top: .45rem; color: #44554b; }
+.summary { margin-block: .8rem 1.3rem; font-weight: 650; }
+.summary span { display: inline-block; margin: 0 1rem .25rem 0; }
+.checks { display: grid; gap: .65rem; }
+article { background: #fffcf6; border: 1px solid #d5dbd0; border-left: 4px solid var(--accent, #5e7265); border-radius: .4rem; padding: .85rem 1rem; }
+article[data-status="stale"] { --accent: #966112; --pill: #fff0c5; }
+article[data-status="failed_on_target"] { --accent: #9a3328; --pill: #ffe0d8; }
+article[data-status="passed_on_target"], article[data-status="reusable"] { --accent: #396048; --pill: #ddedd4; }
+.claim-head { display: flex; gap: .4rem 1rem; justify-content: space-between; align-items: start; flex-wrap: wrap; }
+h3 { font-size: 1rem; overflow-wrap: anywhere; }
+.status { font-size: .83rem; font-weight: 700; background: var(--pill, #e5eae4); border-radius: .26rem; padding: .16rem .43rem; }
+.run { color: #47584d; font-size: .88rem; overflow-wrap: anywhere; margin-top: .2rem; }
+.paths { list-style: none; margin: .6rem 0 0; padding: 0; }
+.paths li + li { border-top: 1px solid #d5dbd0; margin-top: .5rem; padding-top: .5rem; }
+.trail { display: flex; align-items: baseline; flex-wrap: wrap; gap: .2rem .5rem; }
+.trail code { background: #e9ece4; padding: .12rem .3rem; border-radius: .2rem; overflow-wrap: anywhere; }
+.trail .edge { font-size: .69rem; font-weight: 750; color: #4b6154; }
+details { margin-top: .25rem; color: #47584d; font-size: .82rem; }
+summary { cursor: pointer; width: fit-content; }
+.digest { display: block; overflow-wrap: anywhere; }
+.rerun { margin-block: .85rem; padding: .65rem .85rem; background: #e8eee2; overflow-wrap: anywhere; }
+@media print { nav { display: none; } article { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<header><div class="frame hero">
+<p class="wordmark">ProofRelay</p>
+<h1>Which green checks still hold?</h1>
+<p>Follow each change from a declared input to the release checks it affects.</p>
+</div></header>
+<main class="frame">
+
+<nav aria-label="Demo stages"><a href="#baseline">Before the change</a><a href="#target">After the change</a><a href="#revalidated">After revalidation</a></nav>
+<section id="baseline" aria-labelledby="baseline-title"><div class="stage-heading"><div><h2 id="baseline-title">Before the change</h2><p>Review the checks run against the original snapshot.</p></div><code>Snapshot baseline</code></div><p class="summary"><span>3 passed on snapshot</span></p><div class="checks"><article data-status="passed_on_target"><div class="claim-head"><h3>checkout-routes</h3><span class="status">Passed on snapshot</span></div><p class="run"><code>checkout-route-test</code> · Run <code>baseline/checkout-route-test</code></p><ul class="paths" aria-label="Evidence paths"><li><div class="trail"><code>checkout</code><span class="edge">DEPENDS_ON →</span><code>router</code><span class="edge">DEPENDS_ON →</span><code>routing.yaml</code></div><details><summary>Unchanged digest</summary><span class="digest">Verified <code>7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8</code></span><span class="digest">Target <code>7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8</code></span></details></li></ul></article><article data-status="passed_on_target"><div class="claim-head"><h3>pricing-keeps-tiers</h3><span class="status">Passed on snapshot</span></div><p class="run"><code>pricing-tier-test</code> · Run <code>baseline/pricing-tier-test</code></p><ul class="paths" aria-label="Evidence paths"><li><div class="trail"><code>pricing</code><span class="edge">DEPENDS_ON →</span><code>catalog.json</code></div><details><summary>Unchanged digest</summary><span class="digest">Verified <code>62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec</code></span><span class="digest">Target <code>62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec</code></span></details></li></ul></article><article data-status="passed_on_target"><div class="claim-head"><h3>webhook-routes</h3><span class="status">Passed on snapshot</span></div><p class="run"><code>webhook-route-test</code> · Run <code>baseline/webhook-route-test</code></p><ul class="paths" aria-label="Evidence paths"><li><div class="trail"><code>webhook</code><span class="edge">DEPENDS_ON →</span><code>router</code><span class="edge">DEPENDS_ON →</span><code>routing.yaml</code></div><details><summary>Unchanged digest</summary><span class="digest">Verified <code>7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8</code></span><span class="digest">Target <code>7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8</code></span></details></li></ul></article></div></section><section id="target" aria-labelledby="target-title"><div class="stage-heading"><div><h2 id="target-title">After the change</h2><p>Compare historical evidence against the target’s declared inputs.</p></div><code>Snapshot target</code></div><p class="summary"><span>1 reusable evidence</span><span>2 needs revalidation</span></p><p class="rerun"><strong>Checks to rerun</strong> <code>checkout-route-test</code>, <code>webhook-route-test</code></p><div class="checks"><article data-status="stale"><div class="claim-head"><h3>checkout-routes</h3><span class="status">Needs revalidation</span></div><p class="run"><code>checkout-route-test</code> · Run <code>baseline/checkout-route-test</code></p><ul class="paths" aria-label="Evidence paths"><li><div class="trail"><code>checkout</code><span class="edge">DEPENDS_ON →</span><code>router</code><span class="edge">DEPENDS_ON →</span><code>routing.yaml</code></div><details><summary>Changed digest</summary><span class="digest">Verified <code>7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8</code></span><span class="digest">Target <code>4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328</code></span></details></li></ul></article><article data-status="reusable"><div class="claim-head"><h3>pricing-keeps-tiers</h3><span class="status">Reusable evidence</span></div><p class="run"><code>pricing-tier-test</code> · Run <code>baseline/pricing-tier-test</code></p><ul class="paths" aria-label="Evidence paths"><li><div class="trail"><code>pricing</code><span class="edge">DEPENDS_ON →</span><code>catalog.json</code></div><details><summary>Unchanged digest</summary><span class="digest">Verified <code>62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec</code></span><span class="digest">Target <code>62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec</code></span></details></li></ul></article><article data-status="stale"><div class="claim-head"><h3>webhook-routes</h3><span class="status">Needs revalidation</span></div><p class="run"><code>webhook-route-test</code> · Run <code>baseline/webhook-route-test</code></p><ul class="paths" aria-label="Evidence paths"><li><div class="trail"><code>webhook</code><span class="edge">DEPENDS_ON →</span><code>router</code><span class="edge">DEPENDS_ON →</span><code>routing.yaml</code></div><details><summary>Changed digest</summary><span class="digest">Verified <code>7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8</code></span><span class="digest">Target <code>4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328</code></span></details></li></ul></article></div></section><section id="revalidated" aria-labelledby="revalidated-title"><div class="stage-heading"><div><h2 id="revalidated-title">After revalidation</h2><p>Read the new check results alongside evidence that remained reusable.</p></div><code>Snapshot target</code></div><p class="summary"><span>1 passed on snapshot</span><span>1 failed on snapshot</span><span>1 reusable evidence</span></p><div class="checks"><article data-status="passed_on_target"><div class="claim-head"><h3>checkout-routes</h3><span class="status">Passed on snapshot</span></div><p class="run"><code>checkout-route-test</code> · Run <code>target/checkout-route-test</code></p><ul class="paths" aria-label="Evidence paths"><li><div class="trail"><code>checkout</code><span class="edge">DEPENDS_ON →</span><code>router</code><span class="edge">DEPENDS_ON →</span><code>routing.yaml</code></div><details><summary>Unchanged digest</summary><span class="digest">Verified <code>4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328</code></span><span class="digest">Target <code>4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328</code></span></details></li></ul></article><article data-status="reusable"><div class="claim-head"><h3>pricing-keeps-tiers</h3><span class="status">Reusable evidence</span></div><p class="run"><code>pricing-tier-test</code> · Run <code>baseline/pricing-tier-test</code></p><ul class="paths" aria-label="Evidence paths"><li><div class="trail"><code>pricing</code><span class="edge">DEPENDS_ON →</span><code>catalog.json</code></div><details><summary>Unchanged digest</summary><span class="digest">Verified <code>62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec</code></span><span class="digest">Target <code>62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec</code></span></details></li></ul></article><article data-status="failed_on_target"><div class="claim-head"><h3>webhook-routes</h3><span class="status">Failed on snapshot</span></div><p class="run"><code>webhook-route-test</code> · Run <code>target/webhook-route-test</code></p><ul class="paths" aria-label="Evidence paths"><li><div class="trail"><code>webhook</code><span class="edge">DEPENDS_ON →</span><code>router</code><span class="edge">DEPENDS_ON →</span><code>routing.yaml</code></div><details><summary>Unchanged digest</summary><span class="digest">Verified <code>4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328</code></span><span class="digest">Target <code>4a152cc2e34c95a82ffc798822ff18d33cac64d32393acd11df82118beab0328</code></span></details></li></ul></article></div></section>
+</main>
+</body>
+</html>

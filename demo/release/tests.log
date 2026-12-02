@@ -1,0 +1,29 @@
+test_a_different_committed_manifest_makes_coverage_indeterminate (test_git_handoff.GitHandoffTest.test_a_different_committed_manifest_makes_coverage_indeterminate) ... ok
+test_cli_persists_commits_paths_and_digests (test_git_handoff.GitHandoffTest.test_cli_persists_commits_paths_and_digests) ... ok
+test_git_code_and_commands_are_inert (test_git_handoff.GitHandoffTest.test_git_code_and_commands_are_inert) ... ok
+test_invalid_baseline_check_input_has_a_diagnostic (test_git_handoff.GitHandoffTest.test_invalid_baseline_check_input_has_a_diagnostic) ... ok
+test_invalid_revision_missing_file_and_symlink_have_diagnostics (test_git_handoff.GitHandoffTest.test_invalid_revision_missing_file_and_symlink_have_diagnostics) ... ok
+test_legacy_git_runs_require_a_rebuilt_handoff (test_git_handoff.GitHandoffTest.test_legacy_git_runs_require_a_rebuilt_handoff) ... ok
+test_matching_unreviewed_manifests_do_not_run_checks (test_git_handoff.GitHandoffTest.test_matching_unreviewed_manifests_do_not_run_checks) ... ok
+test_missing_verifier_digests_block_reuse (test_git_handoff.GitHandoffTest.test_missing_verifier_digests_block_reuse) ... ok
+test_reader_ignores_worktree_index_filters_and_hooks (test_git_handoff.GitHandoffTest.test_reader_ignores_worktree_index_filters_and_hooks) ... ok
+test_invalid_manifest_fails_explicitly_with_no_store (test_proofrelay.ManifestTest.test_invalid_manifest_fails_explicitly_with_no_store) ... ok
+test_legacy_topology_requires_rebuild_before_reuse (test_proofrelay.NativeTopologyTest.test_legacy_topology_requires_rebuild_before_reuse) ... ok
+test_long_changed_path_is_stale_or_fails_closed_at_search_limit (test_proofrelay.NativeTopologyTest.test_long_changed_path_is_stale_or_fails_closed_at_search_limit) ... ok
+test_missing_component_keeps_claim_visible (test_proofrelay.NativeTopologyTest.test_missing_component_keeps_claim_visible) ... ok
+test_reachable_cycle_is_explicit_and_finite (test_proofrelay.NativeTopologyTest.test_reachable_cycle_is_explicit_and_finite) ... ok
+test_unresolved_dependency_keeps_checkout_indeterminate (test_proofrelay.NativeTopologyTest.test_unresolved_dependency_keeps_checkout_indeterminate) ... ok
+test_absent_digest_is_indeterminate (test_proofrelay.ReportTest.test_absent_digest_is_indeterminate) ... ok
+test_fixture_and_freshness (test_proofrelay.ReportTest.test_fixture_and_freshness) ... ok
+test_persist_and_reopen_with_real_relate (test_proofrelay.ReportTest.test_persist_and_reopen_with_real_relate) ... ok
+test_selected_checks_only_need_their_own_files (test_proofrelay.ReportTest.test_selected_checks_only_need_their_own_files) ... ok
+test_incomplete_evidence_shows_escaped_diagnostics (test_render.RenderTest.test_incomplete_evidence_shows_escaped_diagnostics) ... ok
+test_preview_cli_labels_its_source (test_render.RenderTest.test_preview_cli_labels_its_source) ... ok
+test_render_cli_accepts_product_json_shape (test_render.RenderTest.test_render_cli_accepts_product_json_shape) ... ok
+test_report_values_are_escaped (test_render.RenderTest.test_report_values_are_escaped) ... ok
+test_review_shows_typed_paths_and_revalidation (test_render.RenderTest.test_review_shows_typed_paths_and_revalidation) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 7.070s
+
+OK

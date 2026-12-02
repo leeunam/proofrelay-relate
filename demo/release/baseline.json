@@ -1,0 +1,73 @@
+{
+  "target": "baseline",
+  "checks_to_rerun": [],
+  "claims": [
+    {
+      "claim": "checkout-routes",
+      "check": "checkout-route-test",
+      "run": "baseline/checkout-route-test",
+      "verified_snapshot": "baseline",
+      "status": "passed_on_target",
+      "paths": [
+        {
+          "artifact": "routing.yaml",
+          "path": [
+            "checkout",
+            "router",
+            "routing.yaml"
+          ],
+          "relationship_types": [
+            "DEPENDS_ON",
+            "DEPENDS_ON"
+          ],
+          "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+          "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+        }
+      ]
+    },
+    {
+      "claim": "pricing-keeps-tiers",
+      "check": "pricing-tier-test",
+      "run": "baseline/pricing-tier-test",
+      "verified_snapshot": "baseline",
+      "status": "passed_on_target",
+      "paths": [
+        {
+          "artifact": "catalog.json",
+          "path": [
+            "pricing",
+            "catalog.json"
+          ],
+          "relationship_types": [
+            "DEPENDS_ON"
+          ],
+          "verified_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec",
+          "target_digest": "62dcd98720c37168167e6dc61b4bca359e979a4f6798ef1ca62b5b41bd479dec"
+        }
+      ]
+    },
+    {
+      "claim": "webhook-routes",
+      "check": "webhook-route-test",
+      "run": "baseline/webhook-route-test",
+      "verified_snapshot": "baseline",
+      "status": "passed_on_target",
+      "paths": [
+        {
+          "artifact": "routing.yaml",
+          "path": [
+            "webhook",
+            "router",
+            "routing.yaml"
+          ],
+          "relationship_types": [
+            "DEPENDS_ON",
+            "DEPENDS_ON"
+          ],
+          "verified_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8",
+          "target_digest": "7bfda829168d6d02c66869b06c622c26e9bc4a52c99b2988c0c8481f9f0cfab8"
+        }
+      ]
+    }
+  ]
+}

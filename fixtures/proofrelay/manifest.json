@@ -1,0 +1,14 @@
+{
+  "artifacts": ["catalog.json", "routing.yaml"],
+  "components": {
+    "checkout": ["router"],
+    "webhook": ["router"],
+    "router": ["routing.yaml"],
+    "pricing": ["catalog.json"]
+  },
+  "claims": {
+    "checkout-routes": {"check": "checkout-route-test", "component": "checkout"},
+    "webhook-routes": {"check": "webhook-route-test", "component": "webhook"},
+    "pricing-keeps-tiers": {"check": "pricing-tier-test", "component": "pricing"}
+  }
+}
