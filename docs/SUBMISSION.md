@@ -54,15 +54,10 @@ The verified run is saved in `demo/release/`. [HTML report](../demo/release/inde
 
 The bundled preview uses the synthetic reports in `demo/preview.json`. To inspect the interface without installing Relate, run `PYTHONPATH=src python3 -m proofrelay preview --output /tmp/proofrelay-preview.html`. [README](../README.md)
 
-## Demo script
+## Demo
 
-| Time | Screen | Narration |
-| --- | --- | --- |
-| 0:00–0:15 | Baseline report with three passing checks | “You just received a green release report. Which results can you still trust after the inputs change?” |
-| 0:15–0:35 | Show `webhook → router → routing.yaml` in the target report and expand its digests | “Relate follows two dependency edges to the changed routing file and links it back to the webhook criterion and its earlier passing run.” |
-| 0:35–1:05 | Compare digests for checkout and the pricing control | “The Cypher query retrieves both versions of each digest. Checkout reaches the same changed file through the router. Pricing reaches the catalog, whose digest matches.” |
-| 1:05–1:30 | After-revalidation report | “ProofRelay reran two of the three checks, the same count as the independent transitive selector. Checkout passes and webhook fails on the new inputs. Pricing keeps its earlier run.” |
-| 1:30–1:50 | Reopen the `.rl` file in a terminal and show the README | “This local Relate file keeps the evidence. A fresh read-only invocation retrieves the new runs, and you can reproduce the walkthrough from the README.” |
+[Watch the captioned walkthrough and inspect the interactive report](https://leeunam.github.io/proofrelay-relate/).
+The 53-second walkthrough shows the baseline, the changed commit, the Relate dependency path, the rerun result, and the read-only reopening of the database. It uses a synthetic fixture and no audio.
 
 ## Release checklist
 
@@ -74,6 +69,7 @@ The bundled preview uses the synthetic reports in `demo/preview.json`. To inspec
 ### Entrant steps
 
 - [ ] Confirm the repository license, third-party dependency disclosures, media rights, and final AI disclosure.
-- [ ] Record the 1:50 walkthrough and check anonymous playback. Add the verified demo link to the Devpost entry.
-- [ ] Publish the reviewed GitHub repository with topic `relate`. Verify access while signed out, including the bundled store or its generation instructions. Keep the repository available through the winner announcement and add its link to the Devpost entry.
+- [ ] Add the public demo link to the Devpost entry after checking playback without signing in.
+- [x] [Public GitHub repository](https://github.com/leeunam/proofrelay-relate) published with the `relate` topic. An anonymous clone passed all 24 tests and reopened the included store. Keep the repository and topic available through the winner announcement.
+- [ ] Add the public GitHub link to the Devpost entry.
 - [ ] The entrant reviews declarations and submits through their Devpost account. Record the submission confirmation. [Official rules](https://relate.devpost.com/rules) · [Event checklist](https://relate.devpost.com/)

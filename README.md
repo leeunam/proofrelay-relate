@@ -2,7 +2,7 @@
 
 ProofRelay explains which release checks need revalidation after a dependency changes. It links each acceptance criterion to the check, its original run, and the changed input.
 
-[Watch the 53-second walkthrough and inspect the sample report](docs/index.html).
+[Watch the 53-second walkthrough and inspect the sample report](https://leeunam.github.io/proofrelay-relate/).
 
 ## Run the synthetic demo
 
